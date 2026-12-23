@@ -5,10 +5,9 @@
 // Notes
 #include <nts/application.h>
 
-int WinMain(HINSTANCE instance, HINSTANCE prevInstance, LPSTR cmdLine, int cmdShow)
+// #TODO(kumor): check if __stdcall is needed :D
+int WINAPI WinMain(HINSTANCE instance, HINSTANCE prevInstance, LPSTR cmdLine, int cmdShow)
 {
-    // MessageBoxW(nullptr, L"Hello there", L"Test", MB_ICONQUESTION);
-
-    nts::Application app(640, 480, L"Notes");
+    nts::Application app(640, 480, "Notes");
     return app.Run();
 }
