@@ -25,6 +25,24 @@ namespace nts
 		static WNDCLASSEXA s_m_Class;
 		static LPCSTR s_m_ClassName;
 
+		HFONT m_Font;
+		HWND m_Handle, m_EditBox;
+		std::int32_t m_Width, m_Height;
+		std::string m_Title;
+	};
+
+	class ColorWindow
+	{
+	public:
+		ColorWindow(std::int32_t width, std::int32_t height, const std::string& title);
+		ColorWindow() = default;
+
+		static LRESULT s_Procedure(HWND, UINT, WPARAM, LPARAM);
+
+	private:
+		static WNDCLASSEXA s_m_Class;
+		static LPCSTR s_m_ClassName;
+
 		HWND m_Handle;
 		std::int32_t m_Width, m_Height;
 		std::string m_Title;
